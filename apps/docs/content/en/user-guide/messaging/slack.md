@@ -350,11 +350,12 @@ is recorded, in the brief moment right after it is queued, answers in the
 channel instead. A `/steer` that
 runs as its own queued turn answers privately to its sender; text steered into
 a turn that is already running is answered in that turn's lane, or in the
-channel when it runs after that turn as a turn of its own. Not covered, and
-they may post in the channel: a command resumed or replayed after a gateway
-restart (also one still queued when the gateway restarted), and files,
-streamed replies and interactive prompts the command sends. In a DM, which is
-already private, only a first reply within two minutes replaces the
+channel when it runs after that turn as a turn of its own. A channel slash
+command interrupted by a gateway restart is not resumed; run it again. Not
+covered, and they may post in the channel: a command still queued when the
+gateway restarted, a reply the session queue replays after a restart, and
+files, streamed replies and interactive prompts the command sends. In a DM,
+which is already private, only a first reply within two minutes replaces the
 placeholder. (Commands typed as regular messages — `!cmd` in threads,
 `@Hermes /cmd` — reply as normal visible messages instead.)
 
